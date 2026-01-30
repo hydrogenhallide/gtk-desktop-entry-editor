@@ -1,0 +1,13 @@
+/* Minimal styling - libadwaita handles most of it */
+
+.navigation-sidebar row {
+    padding: 8px 12px;
+}
+
+.dim-label {
+    opacity: 0.55;
+}
+
+.caption {
+    font-size: 0.8em;
+}
